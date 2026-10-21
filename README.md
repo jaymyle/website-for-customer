@@ -1,6 +1,6 @@
 # Testproject
 ## Dit is een testproject
 
-### I stroke my pickle
+### Smaller text
 
 <span style="color:red">Red text</span>
